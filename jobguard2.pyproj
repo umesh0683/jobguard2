@@ -1,0 +1,99 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>41abffc9-48c7-4881-b7e3-4fb8acf113b9</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>jobguard2.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>jobguard2</Name>
+    <RootNamespace>jobguard2</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="app.py" />
+    <Compile Include="check_enc.py" />
+    <Compile Include="check_startup.py" />
+    <Compile Include="check_syntax.py" />
+    <Compile Include="config.py" />
+    <Compile Include="jobguard2.py" />
+    <Compile Include="list_models.py" />
+    <Compile Include="models\user.py" />
+    <Compile Include="models\__init__.py" />
+    <Compile Include="modules\feature_extractor.py" />
+    <Compile Include="modules\forecast_engine.py" />
+    <Compile Include="modules\gemini_engine.py" />
+    <Compile Include="modules\network_graph.py" />
+    <Compile Include="modules\ocr_engine.py" />
+    <Compile Include="modules\psych_analyzer.py" />
+    <Compile Include="modules\scammer_profiler.py" />
+    <Compile Include="modules\scam_genome.py" />
+    <Compile Include="modules\__init__.py" />
+    <Compile Include="routes\admin.py" />
+    <Compile Include="routes\api.py" />
+    <Compile Include="routes\auth.py" />
+    <Compile Include="routes\main.py" />
+    <Compile Include="routes\scanner.py" />
+    <Compile Include="routes\__init__.py" />
+    <Compile Include="run_tests.py" />
+    <Compile Include="test_gemini.py" />
+    <Compile Include="utils\decorators.py" />
+    <Compile Include="utils\helpers.py" />
+    <Compile Include="utils\__init__.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include=".env" />
+    <Content Include=".env.example" />
+    <Content Include="README.md" />
+    <Content Include="requirements.txt" />
+    <Content Include="static\css\dashboard.css" />
+    <Content Include="static\css\main.css" />
+    <Content Include="static\js\dashboard.js" />
+    <Content Include="static\js\genome_viz.js" />
+    <Content Include="static\js\network_graph.js" />
+    <Content Include="static\js\scanner.js" />
+    <Content Include="templates\about.html" />
+    <Content Include="templates\alerts.html" />
+    <Content Include="templates\base.html" />
+    <Content Include="templates\dashboard_admin.html" />
+    <Content Include="templates\dashboard_student.html" />
+    <Content Include="templates\error.html" />
+    <Content Include="templates\forecast.html" />
+    <Content Include="templates\genome_map.html" />
+    <Content Include="templates\index.html" />
+    <Content Include="templates\login.html" />
+    <Content Include="templates\results.html" />
+    <Content Include="templates\scammer_profile.html" />
+    <Content Include="templates\scam_network.html" />
+    <Content Include="templates\scanner.html" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="models\" />
+    <Folder Include="modules\" />
+    <Folder Include="routes\" />
+    <Folder Include="static\" />
+    <Folder Include="static\css\" />
+    <Folder Include="static\js\" />
+    <Folder Include="templates\" />
+    <Folder Include="utils\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>
